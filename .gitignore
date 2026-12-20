@@ -1,0 +1,11 @@
+# Lokalna baza zrzutów ekranu i ustawień użytkownika
+lineups_data/
+config_lineups.txt
+
+# Pliki systemowe i tymczasowe Pythona / PyInstallera
+desktop.ini
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
